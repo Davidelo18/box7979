@@ -1,3 +1,10 @@
-<header><p>Nagłówek</p></header>
-<main><h1>Tytuł treści</h1><p>Akapit.</p></main>
-<footer><p>Stopka</p></footer>
+<div id="content_wrapper" tabindex="-1">
+  <header><h1>Tytuł widoczny</h1></header>
+  <main><h1>Tytuł treści</h1><p>Akapit.</p></main>
+  <footer><p>Stopka</p></footer>
+</div>
+<script>
+  const block = () => document.getElementById('content_wrapper').setAttribute('inert', '');
+  ['mousemove', 'keydown'].forEach(name => document.addEventListener(name, block, { once: true }));
+  setTimeout(block, 5000);
+</script>
